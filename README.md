@@ -2,7 +2,7 @@
 
 Computer Engineering undergraduate at Pai Chai University. I build AI tools and evaluation pipelines for vision and language models.
 
-[LinkedIn](https://www.linkedin.com/in/realseungju/)
+[LinkedIn](https://www.linkedin.com/in/realseungju/) · [Google Scholar](https://scholar.google.com/citations?user=iPtaVe8AAAAJ)
 
 ## Research experience
 
