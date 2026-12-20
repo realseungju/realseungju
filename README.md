@@ -6,7 +6,7 @@ Computer Engineering undergraduate at Pai Chai University. I build AI tools and 
 
 ## Research experience
 
-Undergraduate researcher on IITP- and NRF-funded R&D projects, with 5 recorded appointments and 26 months of participation through November 2026 (Sep 2022–Feb 2024 and Apr 2026–present).
+Undergraduate researcher on IITP- and NRF-funded R&D projects, with 5 recorded appointments and 27 months of participation in total, counted through the end of December 2026 (Sep 2022–Feb 2024 and Apr–Dec 2026).
 
 ## Papers and presentations
 
