@@ -10,7 +10,7 @@ Undergraduate researcher on IITP- and NRF-funded R&D projects, with 5 recorded a
 
 ## Papers and presentations
 
-- **IEEE BigData 2026** · *Attribute-Matched Readouts for Detecting Single-Word Errors in Sketch Descriptions* · Accepted short paper, second author
+- **IEEE BigData 2026** · *Attribute-Matched Readouts for Detecting Single-Word Errors in Sketch Descriptions* · Short paper, second author, co-presented in Phoenix (Dec 17, 2026)
 - **KMMS Fall 2026** · Presented the same sketch-description study in the Outstanding Paper Special Session
 - **ACK 2026** · *이미지 설명문 자동 평가 지표의 속성 변형 민감도 비교* · First author, poster presentation, Bronze Award (Outstanding Paper Award)
 - **KMMS Spring 2026** · Conference attendee
